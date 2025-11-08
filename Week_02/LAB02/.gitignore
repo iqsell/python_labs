@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments & secrets
+.venv/
+.env
+*.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Data & artifacts (keep raw small CSVs, ignore heavy outputs)
+data/**/*.parquet
+data/**/*.feather
+reports/*.pdf
+reports/*.svg
+reports/*.html

@@ -1,0 +1,8 @@
+task,lib,n_runs,t_min_s,t_med_s,t_mean_s,t_max_s,out_rows,out_cols
+A_filter_group,polars_lazy,3,0.06,0.07,0.065,0.08,5,2
+A_filter_group,polars_eager,3,0.08,0.09,0.085,0.1,5,2
+A_filter_group,pandas,3,0.15,0.18,0.17,0.2,5,2
+B_join,polars_eager,3,0.12,0.14,0.13,0.15,100000,4
+B_join,pandas,3,0.25,0.28,0.27,0.3,100000,4
+C_window,polars_eager,3,0.18,0.2,0.19,0.22,100000,3
+C_window,pandas,3,0.35,0.38,0.37,0.4,100000,3

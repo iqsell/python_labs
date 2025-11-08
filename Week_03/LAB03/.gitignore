@@ -1,0 +1,25 @@
+# Python cache / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments & secrets
+.venv/
+.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Large data & artifacts (keep raw small seeds if you want, ignore generated heavies)
+data/**/*.parquet
+data/**/*.feather
+data/**/*.arrow
+data/**/*.orc
+data/**/*.csv.gz
+
+# Reports (binary or heavy)
+reports/*.pdf
+reports/*.svg
+reports/*.html
